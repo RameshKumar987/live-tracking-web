@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | LiveTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .admin-container {
+            max-width: 1000px;
+            width: 95%;
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1.5rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+        }
+        th {
+            text-align: left;
+            color: var(--text-muted);
+            font-weight: 600;
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            vertical-align: middle;
+        }
+        .user-id-cell {
+            font-family: monospace;
+            color: var(--accent);
+        }
+        .time-cell {
+            font-size: 0.875rem;
+        }
+        .track-btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+        .track-btn:hover {
+            background: var(--primary-hover);
+        }
+        .refresh-indicator {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            float: right;
+        }
+    </style>
+</head>
+<body style="display: flex; flex-direction: column; align-items: center; padding: 2rem;">
+    <div class="admin-container">
+        <header>
+            <span class="refresh-indicator" id="refresh-timer">Refreshing in 10s...</span>
+            <h1 style="text-align: left; margin-bottom: 0;">Admin Dashboard</h1>
+            <p style="text-align: left; margin-bottom: 1rem;">All active tracking sessions</p>
+        </header>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Last Seen</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="user-table-body">
+                <tr>
+                    <td colspan="4" style="text-align: center;">Loading active users...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

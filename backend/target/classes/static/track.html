@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Tracking | LiveTrack</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; padding: 0; display: block; }
+        #map { height: 100vh; width: 100vw; background: #0f172a; }
+    </style>
+</head>
+<body>
+    <div class="track-container">
+        <div id="map"></div>
+        
+        <div class="info-overlay">
+            <h1 style="font-size: 1.2rem; margin-bottom: 0.5rem; text-align: left;">Tracking User</h1>
+            <p id="user-display" style="margin-bottom: 1rem; font-size: 0.75rem; color: var(--text-muted); text-align: left;">ID: Loading...</p>
+            
+            <div id="status-display" class="status-badge status-stopped" style="margin-bottom: 1rem; width: 100%;">
+                Connecting...
+            </div>
+
+            <div style="font-size: 0.875rem; color: var(--text-muted);">
+                Last Updated: <span id="last-updated" style="color: var(--text-main);">Never</span>
+            </div>
+            
+            <div id="offline-warning" style="display: none; color: var(--danger); font-size: 0.75rem; margin-top: 0.5rem; font-weight: 600;">
+                ⚠️ User might be offline
+            </div>
+        </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.6.1/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+    
+    <script src="/js/track.js"></script>
+</body>
+</html>

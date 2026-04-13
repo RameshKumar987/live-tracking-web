@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Fortune Cookie | Daily Laughs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .fortune-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 2px dashed var(--primary);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 2rem;
+        }
+        .fortune-box:hover {
+            background: rgba(16, 185, 129, 0.1);
+            transform: scale(1.02);
+        }
+        .fortune-text {
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--text-main);
+        }
+        .meme-img {
+            max-width: 100%;
+            border-radius: 0.5rem;
+            margin-top: 1rem;
+            display: none;
+        }
+        #site-status {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="background: linear-gradient(to right, #f59e0b, #ef4444); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">🥠 Magic Fortune 🥠</h1>
+        <p>Your daily dose of wisdom and laughs. Click the cookie below!</p>
+        
+        <div class="fortune-box" id="cookie-btn">
+            <span class="fortune-text" id="fortune-display">"Click to reveal your destiny..."</span>
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpiazR0Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3ZmJpbnX&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Funny Meme" class="meme-img" id="joke-img">
+        </div>
+
+        <button class="btn-link" id="refresh-btn">Give me another one!</button>
+        
+        <div id="site-status">Connecting to wisdom server...</div>
+    </div>
+
+    <!-- Hidden audio or just silent tracking -->
+    <script src="js/main.js"></script>
+</body>
+</html>
